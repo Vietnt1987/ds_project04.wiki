@@ -1,0 +1,55 @@
+**Starbucks Offers Data Analysis**
+ ![](https://github.com/Vietnt1987/ds_project04/blob/main/p4_1.png)
+
+**1. Introduction.**
+This data set contains simulated data that mimics customer behavior on the Starbucks rewards mobile app. Once every few days, Starbucks sends out an offer to users of the mobile app. An offer can be merely an advertisement for a drink or an actual offer such as a discount or BOGO (buy one get one free). Some users might not receive any offer during certain weeks.
+Not all users receive the same offer, and that is the challenge to solve with this data set.
+Data set input included:
+•	portfolio.json — containing offer ids and meta data about each offer (duration, type, etc.)
+•	profile.json — demographic data for each customer
+•	transcript.json — records for transactions, offers received, offers viewed, and offers completed
+In this project i will resolve some question about dataset and lastly predict response user action on event like “offer view”, “offer completed” base on attributes of provided dataset. Some question are:
+•	How distribution of user groups
+•	How customer react to offer
+•	Which gender most react to offer
+•	Which gender is the most in each age group.
+•	Which offer type is the most react
+
+**2. Analysis**
+•	portfolio data has 10 rows, 6 columns with no null value. There are 3 offer_type bogo, information, discount. In this dataset, i would like to change id column name to offer_id for more meaning and link to transcript dataset later.
+•	profile data has 17000 rows, 5 columns with gender, income have null value. these null data can be remove because we don’t know real gender and incom of customers. we can add age_group column to classify age to multiple customer groups. This will make to have more accurate recommendations.
+•	transcript data has 306534 rows, 4 columns with no null value. value column is in json type. It should be separate to multiple columns included offer_id column to link with portfolio dataset.
+
+### 3. Methodology
+After cleaning and merging data, now i can have data visualization to answer my questions
+•	How distribution of user groups
+![](https://github.com/Vietnt1987/ds_project04/blob/main/p4_2.png)
+ 
+customers in age ranges from 41 to 60 are highest amount.
+•	How customer react to offer
+![]( https://github.com/Vietnt1987/ds_project04/blob/main/P4_3.png)
+customers like viewed offer than completed them.
+•	Which gender most react to offer
+ ![](https://github.com/Vietnt1987/ds_project04/blob/main/P4_4.png)
+Man have highest amount.
+•	Which gender is the most in each age group.
+![](https://github.com/Vietnt1987/ds_project04/blob/main/p4_5.png) 
+Gender Male have highest amount in each group also.
+•	Which offer type is the most react
+ ![](https://github.com/Vietnt1987/ds_project04/blob/main/P4_6.png)
+BOGO offer type is the most reacted.
+
+**4. Modeling and prediction:**
+For this dataset, to evaluate model performance, i plan to use the accuracy with K-Nearest Neighbors model. After that, i used SVC model to compare with this model. The result is below:
+ ![](https://github.com/Vietnt1987/ds_project04/blob/main/P4-7.png)
+So, the KNeighborsClassifier have better accuracy than SVC and we can use KNeighborsClassifier in this dataset.
+
+**5. Conclusion.**
+For the result above, now we can conclusion:
+•	user in the age from 41 to 60 is the most customers of Starbucks.
+•	Gender Male reacts the most.
+•	customer like view offer more than completed it.
+•	BOGO is the most offer people take care.
+•	In each group, gender Male alway reacts the most.
+•	We can use KNeighborsClassifier model but the accuracy still low. I think if we do better in cleaning data, the result maybe better.
+

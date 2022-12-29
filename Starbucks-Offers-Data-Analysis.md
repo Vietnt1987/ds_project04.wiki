@@ -55,14 +55,14 @@ Also, i want to create offer_name column for clearer meaning for recommendations
 
 * add age_group column to table to separate people to multiple groups, which are good for recommendations.
 
-**6.3. **transcript dataset have no null value. For better recommendations, i would like to get only customers who viewed and completed offer. 
+**6.3.** transcript dataset have no null value. For better recommendations, i would like to get only customers who viewed and completed offer. 
 So, in this dataset, there are some step to preprocessing:
 
 * filter data to get only viewed and completed offer.
 
 * separate value column to multiple columns included offer_id column to link with porfolio dataset
 
-**6.4. **merge cleaned 3 dataset above to one dataset, clean merged dataset to start analysis
+**6.4.** merge cleaned 3 dataset above to one dataset, clean merged dataset to start analysis
 
 # Implement
 **7. Data Visualization**
@@ -90,12 +90,12 @@ After cleaning and merging data, now i can have data visualization to answer my 
 In this project, we will predict response of customers to the events which are clasified. So we will choose KNeighborsClassifier model. To evaluate the model performance i use accuracy to see it's result.
 
 # Results
-**9. **Model Evaluation and Validation
+**9.** Model Evaluation and Validation
 
 For this dataset, to evaluate model performance, i plan to use the accuracy with K-Nearest Neighbors model. After that, i used SVC model to compare with this model. The result is below:
  ![](https://github.com/Vietnt1987/ds_project04/blob/main/P4-7.png)
 
-**10. **Justification
+**10.** Justification
 
 So, the KNeighborsClassifier have better accuracy than SVC and we can use KNeighborsClassifier in this dataset.
 

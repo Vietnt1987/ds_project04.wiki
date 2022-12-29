@@ -7,7 +7,16 @@ This data set contains simulated data that mimics customer behavior on the Starb
 Once every few days, Starbucks sends out an offer to users of the mobile app. 
 An offer can be merely an advertisement for a drink or an actual offer such as a discount or BOGO (buy one get one free). 
 Some users might not receive any offer during certain weeks.
+
 Not all users receive the same offer, and that is the challenge to solve with this data set.
+
+Your task is to combine transaction, demographic and offer data to determine which demographic groups respond best to which offer type. This data set is a simplified version of the real Starbucks app because the underlying simulator only has one product whereas Starbucks actually sells dozens of products.
+
+Every offer has a validity period before the offer expires. As an example, a BOGO offer might be valid for only 5 days. You'll see in the data set that informational offers have a validity period even though these ads are merely providing information about a product; for example, if an informational offer has 7 days of validity, you can assume the customer is feeling the influence of the offer for 7 days after receiving the advertisement.
+
+You'll be given transactional data showing user purchases made on the app including the timestamp of purchase and the amount of money spent on a purchase. This transactional data also has a record for each offer that a user receives as well as a record for when a user actually views the offer. There are also records for when a user completes an offer.
+
+Keep in mind as well that someone using the app might make a purchase through the app without having received an offer or seen an offer.
 
 _**2. Data set input included**_
 
@@ -79,21 +88,30 @@ After cleaning and merging data, now i can have data visualization to answer my 
 **8. Modeling and prediction:**
 
 In this project, we will predict response of customers to the events which are clasified. So we will choose KNeighborsClassifier model. To evaluate the model performance i use accuracy to see it's result.
+
 # Results
 **9. **Model Evaluation and Validation
+
 For this dataset, to evaluate model performance, i plan to use the accuracy with K-Nearest Neighbors model. After that, i used SVC model to compare with this model. The result is below:
  ![](https://github.com/Vietnt1987/ds_project04/blob/main/P4-7.png)
 
+**10. **Justification
+
 So, the KNeighborsClassifier have better accuracy than SVC and we can use KNeighborsClassifier in this dataset.
 
-**5. Conclusion.**
-For the result above, now we can conclusion:
+# Conclusion
+**For the result above, now we can conclusion:**
 * user in the age from 41 to 60 is the most customers of Starbucks.
 * Gender Male reacts the most.
 * customer like view offer more than completed it.
 * BOGO is the most offer people take care.
 * In each group, gender Male alway reacts the most.
 
-**6. Improvement.**
+**Improvement**
 * We can use KNeighborsClassifier model but the accuracy still low. I think if we do better in cleaning data, the result maybe better.
+This makes data cleaning especially important and tricky.
+You'll also want to take into account that some demographic groups will make purchases even if they don't receive an offer. From a business perspective, if a customer is going to make a 10 dollar purchase without an offer anyway, you wouldn't want to send a buy 10 dollars get 2 dollars off offer. You'll want to try to assess what a certain demographic group will buy when not receiving any offers.
+
+**References**
+
 

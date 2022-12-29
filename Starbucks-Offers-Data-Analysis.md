@@ -14,7 +14,8 @@ _**2. Data set input included:**_
 * profile.json — demographic data for each customer
 * transcript.json — records for transactions, offers received, offers viewed, and offers completed
 
-**3.Problem Statement**
+**3. Problem Statement:**
+
 In this project i will resolve some question about dataset and lastly predict response user action on event like “offer view”, “offer completed” base on attributes of provided dataset. Some questions are:
 * How distribution of user groups
 * How customer react to offer
@@ -23,6 +24,7 @@ In this project i will resolve some question about dataset and lastly predict re
 * Which offer type is the most react
 
 **4. Metrices**
+
 To evaluate model performance, i plan to use the accuracy with K-Nearest Neighbors model. The reason is we will predict the response of customers to events which provided as classified items. In this case, K-Nearest Neighbors is the good choice to find out the results.
 
 **2. Analysis**

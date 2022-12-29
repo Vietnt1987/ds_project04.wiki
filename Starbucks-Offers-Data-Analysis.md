@@ -2,6 +2,7 @@
  ![](https://github.com/Vietnt1987/ds_project04/blob/main/p4_1.png)
 
 **1. Introduction.**
+
 This data set contains simulated data that mimics customer behavior on the Starbucks rewards mobile app. 
 Once every few days, Starbucks sends out an offer to users of the mobile app. 
 An offer can be merely an advertisement for a drink or an actual offer such as a discount or BOGO (buy one get one free). 
@@ -33,16 +34,16 @@ After cleaning and merging data, now i can have data visualization to answer my 
 customers in age ranges from 41 to 60 are highest amount.
 * How customer react to offer
 ![]( https://github.com/Vietnt1987/ds_project04/blob/main/P4_3.png)
-customers like viewed offer than completed them.
+
 * Which gender most react to offer
  ![](https://github.com/Vietnt1987/ds_project04/blob/main/P4_4.png)
-Man have highest amount.
+
 * Which gender is the most in each age group.
 ![](https://github.com/Vietnt1987/ds_project04/blob/main/p4_5.png) 
-Gender Male have highest amount in each group also.
+
 * Which offer type is the most react
  ![](https://github.com/Vietnt1987/ds_project04/blob/main/P4_6.png)
-BOGO offer type is the most reacted.
+
 
 **4. Modeling and prediction:**
 For this dataset, to evaluate model performance, i plan to use the accuracy with K-Nearest Neighbors model. After that, i used SVC model to compare with this model. The result is below:

@@ -1,7 +1,7 @@
 **Starbucks Offers Data Analysis**
  ![](https://github.com/Vietnt1987/ds_project04/blob/main/p4_1.png)
-# I. Project Definition
-**1. Hig-level overview.**
+# Project Definition
+**1. Project Overview**
 
 This data set contains simulated data that mimics customer behavior on the Starbucks rewards mobile app. 
 Once every few days, Starbucks sends out an offer to users of the mobile app. 
@@ -14,12 +14,16 @@ _**2. Data set input included:**_
 * profile.json — demographic data for each customer
 * transcript.json — records for transactions, offers received, offers viewed, and offers completed
 
+**3.Problem Statement**
 In this project i will resolve some question about dataset and lastly predict response user action on event like “offer view”, “offer completed” base on attributes of provided dataset. Some questions are:
 * How distribution of user groups
 * How customer react to offer
 * Which gender most react to offer
 * Which gender is the most in each age group.
 * Which offer type is the most react
+
+**4. Metrices**
+To evaluate model performance, i plan to use the accuracy with K-Nearest Neighbors model. The reason is we will predict the response of customers to events which provided as classified items. In this case, K-Nearest Neighbors is the good choice to find out the results.
 
 **2. Analysis**
 * portfolio data has 10 rows, 6 columns with no null value. There are 3 offer_type bogo, information, discount. In this dataset, i would like to change id column name to offer_id for more meaning and link to transcript dataset later.

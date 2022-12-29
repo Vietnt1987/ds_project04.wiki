@@ -108,14 +108,21 @@ So, the KNeighborsClassifier have better accuracy than SVC and we can use KNeigh
 * In each group, gender Male alway reacts the most.
 
 **Improvement**
-* We can use KNeighborsClassifier model but the accuracy still low. I think if we do better in cleaning data, the result maybe better.
+
+We can use KNeighborsClassifier model but the accuracy still low. I think if we do better in cleaning data, the result maybe better.
 This makes data cleaning especially important and tricky.
 You'll also want to take into account that some demographic groups will make purchases even if they don't receive an offer. From a business perspective, if a customer is going to make a 10 dollar purchase without an offer anyway, you wouldn't want to send a buy 10 dollars get 2 dollars off offer. You'll want to try to assess what a certain demographic group will buy when not receiving any offers.
 
 **References**
+
 **1.**[sklearn.neighbors.KNeighborsClassifier](https://scikit-learn.org/stable/modules/generated/sklearn.neighbors.KNeighborsClassifier.html)
+
 Examples using sklearn.neighbors.KNeighborsClassifier: Release Highlights for scikit-learn 0.24 Release Highlights for…
+
 **2.** [Nearest Neighbors](https://scikit-learn.org/stable/modules/neighbors.html#neighbors)
+
 sklearn.neighbors provides functionality for unsupervised and supervised neighbors-based learning methods. Unsupervised…
+
 **3.** [sklearn.svm.SVC](https://scikit-learn.org/stable/modules/generated/sklearn.svm.SVC.html)
+
 C-Support Vector Classification. The implementation is based on libsvm. The fit time scales at least quadratically with…

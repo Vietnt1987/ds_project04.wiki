@@ -1,7 +1,7 @@
 **Starbucks Offers Data Analysis**
  ![](https://github.com/Vietnt1987/ds_project04/blob/main/p4_1.png)
-
-**1. Introduction.**
+# I. Project Definition
+**1. Hig-level overview.**
 
 This data set contains simulated data that mimics customer behavior on the Starbucks rewards mobile app. 
 Once every few days, Starbucks sends out an offer to users of the mobile app. 
@@ -9,7 +9,7 @@ An offer can be merely an advertisement for a drink or an actual offer such as a
 Some users might not receive any offer during certain weeks.
 Not all users receive the same offer, and that is the challenge to solve with this data set.
 
-_**Data set input included:**_
+_**2. Data set input included:**_
 * portfolio.json — containing offer ids and meta data about each offer (duration, type, etc.)
 * profile.json — demographic data for each customer
 * transcript.json — records for transactions, offers received, offers viewed, and offers completed

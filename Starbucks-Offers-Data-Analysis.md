@@ -30,8 +30,7 @@ In this project i will resolve some question about dataset and lastly predict re
 After cleaning and merging data, now i can have data visualization to answer my questions
 * How distribution of user groups
 ![](https://github.com/Vietnt1987/ds_project04/blob/main/p4_2.png)
- 
-customers in age ranges from 41 to 60 are highest amount.
+
 * How customer react to offer
 ![]( https://github.com/Vietnt1987/ds_project04/blob/main/P4_3.png)
 
@@ -49,7 +48,7 @@ customers in age ranges from 41 to 60 are highest amount.
 For this dataset, to evaluate model performance, i plan to use the accuracy with K-Nearest Neighbors model. After that, i used SVC model to compare with this model. The result is below:
  ![](https://github.com/Vietnt1987/ds_project04/blob/main/P4-7.png)
 
-So,the KNeighborsClassifier have better accuracy than SVC and we can use KNeighborsClassifier in this dataset.
+So, the KNeighborsClassifier have better accuracy than SVC and we can use KNeighborsClassifier in this dataset.
 
 **5. Conclusion.**
 For the result above, now we can conclusion:

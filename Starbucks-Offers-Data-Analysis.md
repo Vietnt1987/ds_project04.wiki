@@ -78,6 +78,9 @@ After cleaning and merging data, now i can have data visualization to answer my 
 
 **8. Modeling and prediction:**
 
+In this project, we will predict response of customers to the events which are clasified. So we will choose KNeighborsClassifier model. To evaluate the model performance i use accuracy to see it's result.
+# Results
+**9. **Model Evaluation and Validation
 For this dataset, to evaluate model performance, i plan to use the accuracy with K-Nearest Neighbors model. After that, i used SVC model to compare with this model. The result is below:
  ![](https://github.com/Vietnt1987/ds_project04/blob/main/P4-7.png)
 
